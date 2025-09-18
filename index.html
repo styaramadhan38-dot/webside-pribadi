@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arya Satya Ramadhan - Website Pribadi</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {margin:0;font-family:"Segoe UI",sans-serif;background:#f4f6f9;color:#333;}
+    header {background:linear-gradient(90deg,#4CAF50,#2e7d32);color:white;padding:20px;text-align:center;}
+    nav {display:flex;justify-content:center;background:#333;}
+    nav a {color:white;padding:14px 20px;text-decoration:none;transition:0.3s;}
+    nav a:hover {background:#4CAF50;}
+    section {display:none;padding:20px;animation:fadeIn 0.5s ease-in-out;}
+    section.active {display:block;}
+    h2 {color:#2e7d32;}
+    footer {background:#333;color:white;text-align:center;padding:10px;margin-top:20px;}
+    form input,form textarea {width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #ccc;}
+    form input[type="submit"] {background:#4CAF50;color:white;border:none;cursor:pointer;transition:0.3s;}
+    form input[type="submit"]:hover {background:#45a049;}
+    .social-icons a {margin:0 10px;font-size:1.8rem;transition:transform 0.3s;}
+    .social-icons a:hover {transform:scale(1.2);}
+    @keyframes fadeIn {from{opacity:0;}to{opacity:1;}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Website Pribadi Arya Satya Ramadhan</h1>
+    <p>Belajar | Berbagi | Berkarya</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('home')">Home</a>
+    <a href="#" onclick="showSection('about')">Tentang Saya</a>
+    <a href="#" onclick="showSection('materi')">Materi</a>
+    <a href="#" onclick="showSection('tugas')">Tugas</a>
+    <a href="#" onclick="showSection('artikel')">Artikel</a>
+    <a href="#" onclick="showSection('login')">Login</a>
+    <a href="#" onclick="showSection('kontak')">Kontak</a>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="active">
+    <h2>Pengertian Kalkulus Perguruan Tinggi</h2>
+    <p>Kalkulus adalah cabang dari matematika yang mempelajari tentang perubahan. Dalam kalkulus terdapat dua konsep utama, yaitu <b>turunan (differential calculus)</b> yang membahas laju perubahan, dan <b>integral (integral calculus)</b> yang membahas tentang akumulasi atau luas di bawah kurva.</p>
+
+    <p>Di perguruan tinggi, kalkulus digunakan sebagai dasar dalam berbagai bidang ilmu, seperti teknik, sains, ekonomi, komputer, hingga kedokteran. Kalkulus membantu mahasiswa memahami model-model matematika yang menggambarkan fenomena nyata, mulai dari gerak benda, pertumbuhan populasi, aliran listrik, hingga optimasi dalam bisnis.</p>
+
+    <p>Secara umum, tujuan mempelajari kalkulus di perguruan tinggi adalah agar mahasiswa mampu:</p>
+    <ul>
+      <li>Memahami konsep limit, turunan, dan integral.</li>
+      <li>Menggunakan kalkulus untuk memodelkan masalah nyata.</li>
+      <li>Menerapkan kalkulus dalam bidang ilmu sesuai jurusan masing-masing.</li>
+    </ul>
+
+    <p>Dengan penguasaan kalkulus, mahasiswa tidak hanya menguasai teori matematika, tetapi juga keterampilan analisis untuk memecahkan berbagai permasalahan kompleks dalam dunia nyata.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>Saya Arya Satya Ramadhan, seorang pengembang web yang memiliki ketertarikan pada teknologi, matematika, dan pendidikan. Saya senang membuat situs yang sederhana, modern, dan bermanfaat bagi banyak orang.</p>
+  </section>
+
+  <!-- MATERI -->
+  <section id="materi">
+    <h2>Ringkasan Sistem Bilangan Beserta Contohnya</h2>
+
+    <p><b>Paragraf 1:</b> Sistem bilangan adalah cara merepresentasikan angka menggunakan simbol tertentu. Setiap sistem ditentukan oleh basis (radix) yang menunjukkan jumlah simbol yang dipakai. Misalnya, desimal berbasis 10.</p>
+
+    <p><b>Paragraf 2:</b> <b>Sistem Desimal</b> (basis 10) adalah yang paling sering digunakan sehari-hari. Simbol yang dipakai: 0–9.  
+    <i>Contoh:</i> 356 berarti (3×10²) + (5×10¹) + (6×10⁰) = 300 + 50 + 6.</p>
+
+    <p><b>Paragraf 3:</b> <b>Sistem Biner</b> (basis 2) hanya memakai simbol 0 dan 1. Digunakan dalam komputer karena sesuai dengan kondisi ON (1) dan OFF (0).  
+    <i>Contoh:</i> 1011₂ = (1×2³) + (0×2²) + (1×2¹) + (1×2⁰) = 11₁₀.</p>
+
+    <p><b>Paragraf 4:</b> <b>Sistem Oktal</b> (basis 8) menggunakan simbol 0–7.  
+    <i>Contoh:</i> 157₈ = 111₁₀.</p>
+
+    <p><b>Paragraf 5:</b> <b>Sistem Heksadesimal</b> (basis 16) menggunakan simbol 0–9 dan A–F (untuk 10–15).  
+    <i>Contoh:</i> 2F₁₆ = 47₁₀.</p>
+
+    <p><b>Paragraf 6:</b> Konversi dari <b>Desimal ke Biner</b> dilakukan dengan pembagian berulang.  
+    <i>Contoh:</i> 25₁₀ = 11001₂.</p>
+
+    <p><b>Paragraf 7:</b> Konversi dari <b>Biner ke Oktal</b> dilakukan dengan mengelompokkan 3 digit biner.  
+    <i>Contoh:</i> 110101₂ = 65₈.</p>
+
+    <p><b>Paragraf 8:</b> Konversi dari <b>Biner ke Heksadesimal</b> dilakukan dengan mengelompokkan 4 digit biner.  
+    <i>Contoh:</i> 10111100₂ = BC₁₆.</p>
+
+    <p><b>Paragraf 9:</b> Sistem bilangan penting dalam pemrograman, jaringan komputer, dan desain perangkat keras. Misalnya, alamat IP ditulis dalam desimal, sedangkan data di komputer disimpan dalam biner.</p>
+
+    <p><b>Paragraf 10:</b> Pemahaman sistem bilangan mempermudah memahami logika komputer, representasi data, hingga kriptografi modern. Dengan memahami konversinya, kita bisa lebih mudah belajar pemrograman dan teknologi digital.</p>
+
+    <h3>Referensi:</h3>
+    <ul>
+      <li>Rosen, K. H. (2012). Discrete Mathematics and Its Applications.</li>
+      <li>Mano, M. Morris. (2017). Digital Design.</li>
+      <li>Wikipedia - Number System</li>
+    </ul>
+  </section>
+
+  <!-- TUGAS -->
+  <section id="tugas">
+    <h2>Pengumpulan Tugas</h2>
+    <form action="https://formspree.io/f/mayvlbde" method="POST" enctype="multipart/form-data">
+      <input type="text" name="nama" placeholder="Nama Anda" required>
+      <input type="text" name="judul" placeholder="Judul Tugas" required>
+      <input type="file" name="file" required>
+      <input type="submit" value="Kirim Tugas">
+    </form>
+  </section>
+
+  <!-- ARTIKEL -->
+  <section id="artikel">
+    <h2>Artikel</h2>
+    <form id="articleForm">
+      <input type="text" id="articleTitle" placeholder="Judul Artikel" required>
+      <textarea id="articleContent" rows="5" placeholder="Tulis artikel Anda..." required></textarea>
+      <input type="submit" value="Tambah Artikel">
+    </form>
+    <div id="articleList"></div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login">
+    <h2>Login</h2>
+    <form action="https://formspree.io/f/mayvlbde" method="POST">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <input type="hidden" name="_subject" value="Login Baru dari Website">
+      <input type="submit" value="Login">
+    </form>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <h2>Kontak Saya</h2>
+    <p><b>Nama:</b> Arya Satya Ramadhan</p>
+    <p><b>No. HP:</b> <a href="tel:085134465160">085134465160</a></p>
+    <p><b>Email:</b> <a href="mailto:aryarmmdhan@gmail.com">aryarmmdhan@gmail.com</a></p>
+
+    <div class="social-icons">
+      <a href="https://wa.me/6285134465160" target="_blank" style="color:#25D366;"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/" target="_blank" style="color:#E4405F;"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank" style="color:#0A66C2;"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Arya Satya Ramadhan</p>
+  </footer>
+
+  <script>
+    // Ganti section aktif
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+
+    // Tambah artikel dinamis
+    document.getElementById("articleForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      let title = document.getElementById("articleTitle").value;
+      let content = document.getElementById("articleContent").value;
+      let list = document.getElementById("articleList");
+
+      let div = document.createElement("div");
+      div.innerHTML = `<h3>${title}</h3><p>${content}</p>`;
+      div.style.background = "#eef";
+      div.style.padding = "10px";
+      div.style.margin = "10px 0";
+      div.style.borderRadius = "8px";
+
+      list.appendChild(div);
+      document.getElementById("articleForm").reset();
+    });
+  </script>
+</body>
+</html>
